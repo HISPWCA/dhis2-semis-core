@@ -5,8 +5,8 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1)\n"
-"POT-Creation-Date: 2026-02-16T09:41:34.839Z\n"
-"PO-Revision-Date: 2026-02-16T09:41:34.840Z\n"
+"POT-Creation-Date: 2026-08-13T10:07:39.396Z\n"
+"PO-Revision-Date: 2026-08-13T10:07:39.396Z\n"
 
 msgid "No configuration found!"
 msgstr "No configuration found!"
@@ -62,6 +62,30 @@ msgstr "School"
 msgid "Error message"
 msgstr "Error message"
 
+msgid "New Records"
+msgstr "New Records"
+
+msgid "Invalid Records"
+msgstr "Invalid Records"
+
+msgid "Imported Records"
+msgstr "Imported Records"
+
+msgid "Updated Records"
+msgstr "Updated Records"
+
+msgid "Error"
+msgstr "Error"
+
+msgid "Total rows"
+msgstr "Total rows"
+
+msgid "No records to display!"
+msgstr "No records to display!"
+
+msgid "Errors"
+msgstr "Errors"
+
 msgid "Dry Run"
 msgstr "Dry Run"
 
@@ -105,30 +129,6 @@ msgstr ""
 
 msgid "Summary"
 msgstr "Summary"
-
-msgid "New Records"
-msgstr "New Records"
-
-msgid "Invalid Records"
-msgstr "Invalid Records"
-
-msgid "Imported Records"
-msgstr "Imported Records"
-
-msgid "Updated Records"
-msgstr "Updated Records"
-
-msgid "Error"
-msgstr "Error"
-
-msgid "Total rows"
-msgstr "Total rows"
-
-msgid "No records to display!"
-msgstr "No records to display!"
-
-msgid "Errors"
-msgstr "Errors"
 
 msgid "Export Data Details"
 msgstr "Export Data Details"
@@ -175,14 +175,14 @@ msgstr "Cancel"
 msgid "Continue"
 msgstr "Continue"
 
+msgid "More Filters"
+msgstr "More Filters"
+
 msgid "Update"
 msgstr "Update"
 
 msgid "Restore"
 msgstr "Restore"
-
-msgid "More Filters"
-msgstr "More Filters"
 
 msgid "Enter text"
 msgstr "Enter text"
@@ -232,17 +232,11 @@ msgstr "rows will be affected"
 msgid "Student promotion"
 msgstr "Student promotion"
 
-msgid "Enrollment History"
-msgstr "Enrollment History"
+msgid "Print PDF"
+msgstr "Print PDF"
 
-msgid "This {{section}} is already enrolled for this year."
-msgstr "This {{section}} is already enrolled for this year."
-
-msgid "New enrollment"
-msgstr "New enrollment"
-
-msgid "No enrollments found."
-msgstr "No enrollments found."
+msgid "Print Excel"
+msgstr "Print Excel"
 
 msgid "View history"
 msgstr "View history"
@@ -276,6 +270,18 @@ msgstr "Continue serching or click"
 
 msgid "if you want to register as a new"
 msgstr "if you want to register as a new"
+
+msgid "Enrollment History"
+msgstr "Enrollment History"
+
+msgid "This {{section}} is already enrolled for this year."
+msgstr "This {{section}} is already enrolled for this year."
+
+msgid "New enrollment"
+msgstr "New enrollment"
+
+msgid "No enrollments found."
+msgstr "No enrollments found."
 
 msgid "rows selected"
 msgstr "rows selected"

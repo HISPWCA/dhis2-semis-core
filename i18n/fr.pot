@@ -1046,3 +1046,9 @@ msgstr "Configurations non valides !"
 
 msgid "The configurations found are not compatible with this version of SEMIS, please go to configurations app below and update the configrations!"
 msgstr "Les configurations trouvées ne sont pas compatibles avec cette version de SEMIS. Veuillez vous rendre dans l'application de configurations ci-dessous et mettre à jour les configurations !"
+
+msgid "Print PDF"
+msgstr "Imprimer PDF"
+
+msgid "Print Excel"
+msgstr "Imprimer Excel"
