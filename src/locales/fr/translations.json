@@ -327,5 +327,6 @@
     "Invalid configurations!": "Configurations non valides !",
     "The configurations found are not compatible with this version of SEMIS, please go to configurations app below and update the configrations!": "Les configurations trouvées ne sont pas compatibles avec cette version de SEMIS. Veuillez vous rendre dans l'application de configurations ci-dessous et mettre à jour les configurations !",
     "Print PDF": "Imprimer PDF",
-    "Print Excel": "Imprimer Excel"
+    "Print Excel": "Imprimer Excel",
+    "Invalid Leaner internal id !": "Identifiant interne de l'apprenant invalide !"
 }

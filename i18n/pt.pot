@@ -1052,3 +1052,6 @@ msgstr "Imprimir PDF"
 
 msgid "Print Excel"
 msgstr "Imprimir Excel"
+
+msgid "Invalid Leaner internal id !"
+msgstr "ID interno do aluno inválido!"

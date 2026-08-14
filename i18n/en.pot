@@ -5,8 +5,8 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1)\n"
-"POT-Creation-Date: 2026-08-14T08:10:18.186Z\n"
-"PO-Revision-Date: 2026-08-14T08:10:18.186Z\n"
+"POT-Creation-Date: 2026-08-14T16:27:51.625Z\n"
+"PO-Revision-Date: 2026-08-14T16:27:51.625Z\n"
 
 msgid "No configuration found!"
 msgstr "No configuration found!"
@@ -318,6 +318,9 @@ msgstr "Next Page"
 
 msgid "No data to display"
 msgstr "No data to display"
+
+msgid "Invalid Leaner internal id !"
+msgstr "Invalid Leaner internal id !"
 
 msgid "Hello {{name}}"
 msgstr "Hello {{name}}"
@@ -1105,11 +1108,3 @@ msgstr "Staff Re-enroll"
 msgctxt "Date"
 msgid "Enrollment"
 msgstr "Enrollment_Date"
-
-msgctxt "Application title"
-msgid "__MANIFEST_APP_TITLE"
-msgstr "SEMIS"
-
-msgctxt "Application description"
-msgid "__MANIFEST_APP_DESCRIPTION"
-msgstr "SEMIS"
