@@ -13,6 +13,11 @@
 
 - C'est parfait tout marche tres bien. maintenant avec d'écrir l'id dans le fichier excel , format l'affichage en ajouter des tirets
 
+- c'est parfait. fait la meme pour l'**Export Existing students** ( le format de l'id Leaner Internal ID )
+
+- Format le code  si  et seulement si le code est un code damm algo valide pour la partie  **Export Existing Students** lors du formattage dans le fichier excel
+  
+
 ### NB:
 - Lit tout le code pour comprendre l'architecture , la facons dont c'est codé, etc...
 - Tu doit coder en suivant la façons dont les choses sont coder.
